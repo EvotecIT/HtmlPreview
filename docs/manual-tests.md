@@ -27,3 +27,4 @@ Use a local server or GitHub Pages deployment and run `tools/prepare-site.ps1` b
 23. On an example page, confirm SVG and PNG downloads point to the raw artifacts.
 24. Load a report URL containing query parameters. Confirm its `html-preview-source-url` meta tag retains the full source URL, while the document base still resolves relative assets from the source directory. Repeat with a nested report.
 25. In the ChartForgeX catalog, select a theme and search filter, open an example, select PNG and follow another variant. Confirm the selected format and theme survive, then return to the catalog and confirm the filter survives.
+26. Preview `samples/multi-page/index.html` using a GitHub file URL with a full commit SHA. Copy the preview link and open it in a separate browser session. Follow **Open details** and confirm its source URL carries the same commit SHA and the details report renders.
