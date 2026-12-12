@@ -28,6 +28,10 @@ https://raw.githubusercontent.com/OWNER/REPO/BRANCH/path/report.html
 
 For heavy report catalogs, nested HTML iframes default to lazy placeholders. Add `embed=live` to render nested HTML previews immediately, or `embed=off` to skip them.
 
+### Share a specific report revision
+
+A preview made from a `main` URL follows the latest version on that branch. For a review that should use the same report files later, open the file on GitHub and press `Y` to turn its address into a [commit permalink](https://docs.github.com/en/repositories/working-with-files/getting-permanent-links-to-files). Paste that address into the viewer, then use **Copy preview link**. Relative links to other reports in the same repository keep the commit from the original file URL.
+
 ## What Happens
 
 ```mermaid
